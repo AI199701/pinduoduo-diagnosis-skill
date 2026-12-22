@@ -2,46 +2,39 @@
 
 [中文](README.md) | **English**
 
-**In one sentence:** This is a "diagnosis handbook" for an AI assistant. You feed it your shop's numbers, and following the rules in this handbook it tells you what is wrong with your Pinduoduo shop, what to fix first, by how much, how long to observe, and when to stop.
+## About this project
 
-**Source:** All 536 videos by Douyin creator "宗泽PDD实战" (Zongze PDD Practical Operations), 2018–2026 including 3 pinned videos, distilled one by one into executable decision rules. Every rule can be traced back to its source video link.
+This is a "diagnosis handbook" for an AI assistant. No coding, no technical skills needed. Hand these files plus your shop's numbers to any AI assistant, and following the rules in this handbook it will tell you what is wrong with your Pinduoduo shop, what to fix first, by how much, how long to observe, and when to stop — like an operator with eight years of experience reviewing your shop, except every piece of advice can be traced back to its source.
 
-> No technical skills needed: you don't write any code. Hand the files in this repo to any AI assistant (send the files, or paste the contents), then send it your shop data, and it will diagnose by the rules.
+**Source:** All 536 videos by Douyin creator "宗泽PDD实战" (Zongze PDD Practical Operations), 2018–2026 including 3 pinned videos, distilled one by one into executable decision rules. Every rule can be traced back to its source video link (see `sources.md`).
 
----
+**Questions it helps you answer:**
 
-## Who this is for, and when to use it
+- My shop has no traffic, or traffic is dropping — where exactly is the problem?
+- Ads are burning money with no orders (empty burn) — raise the bid, lower the ROI target, or stop?
+- A new listing is stuck in cold start — how much should I raise the bid, and how many days apart?
+- ROI won't hold the breakeven line — push through, adjust, or cut losses?
+- Should I join this promotion event? Volume dropped — what do I check first? Are smart coupons squeezing my ad traffic?
 
-- Pinduoduo sellers / operators whose shop has problems like: no traffic, traffic dropping, traffic but no orders, ad spend burning money with no return, a new listing stuck in cold start, ROI (see glossary below) below breakeven, deciding whether to join a promotion event, or volume dropping for unknown reasons.
-- Anyone who wants decisions based on traceable, checkable rules instead of gut-feel price and bid changes.
-- As an "operations brain" for an AI assistant: the AI does the rule-based math and prioritization; you provide real data and make the final call.
+**What it cannot do:** It is not an official Pinduoduo tool. It cannot log into your seller backend, change prices, or run ads for you — every action is yours to take in the backend. It cannot guarantee profit; platform rules keep changing and the current seller-backend pages always win. When data is too thin it will refuse to conclude (by design — see "Important notes").
 
-## What this is NOT for
+## How to use it (just follow along)
 
-- It is not an official Pinduoduo tool. It cannot log into your seller backend, change prices, or run ads for you. Every action is yours to take in the backend.
-- It cannot guarantee profit. The rules are distilled from one creator's eight years of experience; platform rules keep changing, and the current seller-backend pages always win.
-- When data is too thin it will refuse to conclude (by design — see "Important notes"). It is not for people who just want to hear "just change the price."
-- It does not cover sourcing/supply, shipping and after-sales, or violation appeals — topics this handbook doesn't address.
+### Step 1: Give the handbook to an AI (pick one)
 
-## Glossary (read these first and the rest will make sense)
+**Option A: Download the files (recommended, works with any AI)**
 
-- **ROI (return on ad spend)**: how much sales revenue 1 yuan of ad spend buys back. ROI 2 means 100 yuan of ads produced 200 yuan of sales.
-- **Breakeven ROI**: the ROI at which you exactly break even. Below it, ads lose money on every sale. Formula: selling price ÷ (selling price − all-in cost).
-- **Bid**: what you're willing to pay per click (or per conversion).
-- **Daily cap**: the maximum an ad plan may spend per day.
-- **Cold start**: the early stage of a new listing when the system doesn't know it yet and there's no data history.
-- **Empty burn**: ads are spending money but producing no (or almost no) orders.
-- **Ad loss (车损)**: losses caused by advertising. A moderate early loss to buy data is acceptable; beyond a limit you must cut losses.
-- **Black label (黑标)**: a platform certification mark for quality sellers (visible on the shop homepage). Black-label and ordinary shops play by different tactics, so diagnosis starts by telling them apart.
-- **多多招财 (Duoduo Zhaocai)**: the current name of the ad entry in the seller backend, with two modes: "stable-cost promotion" and "whole-shop托管 (managed)". Older videos say "商品推广" / "托管" — the mapping is in `promotion-mode-mapping.md`.
-
-## How to use it (4 steps)
-
-### Step 1: Give the handbook to an AI
-
-Send the whole repo folder to the AI, or paste the main files, and say this (copy-paste ready):
+1. At the top right of this repository page, click the green **Code** button;
+2. In the menu that pops up, click **Download ZIP** to save the archive to your computer or phone;
+3. Unzip it — you get a folder;
+4. Open the AI assistant you normally use and send it the whole folder (or the files inside);
+5. Then copy-paste this prompt to it:
 
 > Please diagnose my Pinduoduo shop using this Skill: first read SKILL.md and knowledge-base-536.md, first confirm whether my shop is black-label or not and whether my ads run in stable-cost or whole-shop-managed mode, then ask me for data using the checklist in diagnosis-template.md, then output a diagnosis and action plan. Do not invent rules that aren't in the handbook; if data is insufficient, say exactly what's missing.
+
+**Option B: No download — send the link**
+
+If your AI assistant can open web links, send it this repository's URL plus the prompt above and let it read the files itself. If it can't read links, use Option A.
 
 ### Step 2: Give the AI your shop data
 
@@ -70,6 +63,31 @@ The AI outputs in a fixed format, roughly like this (example; numbers are made u
 ### Step 4: Execute and review
 
 Follow the report's time bands (today / test in 3 days / observe 7–14 days). When an observation window ends, feed the new numbers back to the AI for review. Don't change five things a day — every change needs an observation window, or you can't tell which change did what.
+
+## Who this is for, and when to use it
+
+- Pinduoduo sellers / operators whose shop has problems like: no traffic, traffic dropping, traffic but no orders, ad spend burning money with no return, a new listing stuck in cold start, ROI (see glossary below) below breakeven, deciding whether to join a promotion event, or volume dropping for unknown reasons.
+- Anyone who wants decisions based on traceable, checkable rules instead of gut-feel price and bid changes.
+- As an "operations brain" for an AI assistant: the AI does the rule-based math and prioritization; you provide real data and make the final call.
+
+## What this is NOT for
+
+- It is not an official Pinduoduo tool. It cannot log into your seller backend, change prices, or run ads for you. Every action is yours to take in the backend.
+- It cannot guarantee profit. The rules are distilled from one creator's eight years of experience; platform rules keep changing, and the current seller-backend pages always win.
+- When data is too thin it will refuse to conclude (by design — see "Important notes"). It is not for people who just want to hear "just change the price."
+- It does not cover sourcing/supply, shipping and after-sales, or violation appeals — topics this handbook doesn't address.
+
+## Glossary (look up unfamiliar terms here)
+
+- **ROI (return on ad spend)**: how much sales revenue 1 yuan of ad spend buys back. ROI 2 means 100 yuan of ads produced 200 yuan of sales.
+- **Breakeven ROI**: the ROI at which you exactly break even. Below it, ads lose money on every sale. Formula: selling price ÷ (selling price − all-in cost).
+- **Bid**: what you're willing to pay per click (or per conversion).
+- **Daily cap**: the maximum an ad plan may spend per day.
+- **Cold start**: the early stage of a new listing when the system doesn't know it yet and there's no data history.
+- **Empty burn**: ads are spending money but producing no (or almost no) orders.
+- **Ad loss (车损)**: losses caused by advertising. A moderate early loss to buy data is acceptable; beyond a limit you must cut losses.
+- **Black label (黑标)**: a platform certification mark for quality sellers (visible on the shop homepage). Black-label and ordinary shops play by different tactics, so diagnosis starts by telling them apart.
+- **多多招财 (Duoduo Zhaocai)**: the current name of the ad entry in the seller backend, with two modes: "stable-cost promotion" and "whole-shop托管 (managed)". Older videos say "商品推广" / "托管" — the mapping is in `promotion-mode-mapping.md`.
 
 ## Core rules at a glance (the five-sentence main line)
 
@@ -121,7 +139,7 @@ pinduoduo-diagnosis-skill/
 
 Isolated blind test: **8/8 passed**. Method: 8 shop cases were written (empty burn, cold-start bid raise, smart-coupon squeeze, double-high, ad-loss stop-loss, traffic interception drop, black-label distinction, insufficient data) with answer keys sealed; an executor who took no part in the distillation answered using only the Skill files and the cases, then answers were scored case by case. All 8 matched the rules on numbers, actions, and source labelling (user rule / translation layer), and the insufficient-data case correctly refused to invent a conclusion.
 
-Honest limitations: these were synthetic cases under procedural isolation (the executor was constrained by instruction to read only designated files, not physically isolated). This proves the Skill text is sufficient for someone who didn't do the distillation to reach rule-consistent diagnoses on these 8 case types — it is not a validation of real-shop business results. The test also surfaced 7 wording-clarity improvements (calculation basis of some criteria, priority hand-offs, etc.), recorded as known limitations pending revision; they don't affect the main rules' execution.
+Honest limitations: these were synthetic cases under procedural isolation (the executor was constrained by instruction to read only designated files, not physically isolated). This proves the Skill text is sufficient for someone who didn't do the distillation to reach rule-consistent diagnoses on these 8 case types — it is not a validation of real-shop business results. The test also surfaced 7 wording-clarity improvements (calculation basis of some criteria, priority hand-offs, etc.), which were revised and applied on 2026-12-22; they don't affect the main rules' execution.
 
 ## Disclaimer
 
