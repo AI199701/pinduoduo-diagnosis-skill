@@ -64,6 +64,50 @@ The AI outputs in a fixed format, roughly like this (example; numbers are made u
 
 Follow the report's time bands (today / test in 3 days / observe 7–14 days). When an observation window ends, feed the new numbers back to the AI for review. Don't change five things a day — every change needs an observation window, or you can't tell which change did what.
 
+### Install it into your AI (pick the one you use)
+
+Whichever AI you use, give it at least these three files: `SKILL.md`, `knowledge-base-536.md`, and `diagnosis-template.md` (upload the whole folder if you can). Then copy-paste the prompt from Step 1 — that's the installation done. Pick your platform below. Platform interfaces change often, so button names may differ slightly from what's written here; go by what you actually see, and if you can't find a button, look for "upload files" inside the "new project / new assistant" flow.
+
+**Universal method (works with any AI — use this if unsure)**
+
+1. Download and unzip the ZIP as in Step 1, Option A;
+2. Open your AI, start a new chat, and send it the three files above (or the whole folder);
+3. Copy-paste the Step 1 prompt, then provide your data as in Step 2.
+
+**ChatGPT**
+
+1. In the left sidebar, find "Projects" and create a new project (any name, e.g. "Pinduoduo diagnosis"); or create a custom GPT under "Explore GPTs / My GPTs";
+2. In the project (or custom GPT) settings, look for "Add files / Knowledge / Upload" and upload the three files;
+3. Paste the Step 1 prompt into the project instructions (or the GPT's instructions box) and save;
+4. From then on, just start chats inside that project (or GPT) and give it your data — no need to re-upload.
+   No paid plan or no Projects feature? Use the universal method above; it works just as well.
+
+**Claude**
+
+1. In the left sidebar, find "Projects" and create a new project;
+2. In the project's knowledge area (Project knowledge), click add/upload and upload the three files;
+3. Paste the Step 1 prompt into the project instructions;
+4. After that, chat inside this project and give it your data. If creating a project feels like too much, simply upload the files in a regular chat and send the prompt.
+
+**Gemini**
+
+1. Find the "Gems" (custom assistants) entry and create a new Gem;
+2. Paste the Step 1 prompt into the Gem's instructions box; if file upload is available, add the three files as its knowledge files;
+3. Save, then chat with this Gem and give it your data. Can't find Gems? Upload the files in a regular chat and send the prompt instead.
+
+**Doubao / DeepSeek / Kimi / Tongyi and other Chinese AI apps**
+
+1. Start a new chat and check for an "upload file / attachment" button next to the input box (usually a paperclip or plus icon);
+2. If there is one, upload the three files, then copy-paste the Step 1 prompt;
+3. If there's no upload option or the upload fails: open `SKILL.md` in a text editor, select all, copy, and paste its contents into the chat, then send the prompt;
+4. Then provide your shop data as in Step 2. Note: the handbook does not carry over to a new chat, so re-send the files (or paste the contents again) each time you start fresh.
+
+**Muse / other agents that support Skills**
+
+1. Download and unzip the ZIP to get the whole folder;
+2. Put the whole folder into your agent's skills directory (check its own docs for the exact location; with `SKILL.md` at the folder root it will be recognized);
+3. Then just tell it "diagnose my shop with the Pinduoduo diagnosis Skill" and give it your data.
+
 ## Who this is for, and when to use it
 
 - Pinduoduo sellers / operators whose shop has problems like: no traffic, traffic dropping, traffic but no orders, ad spend burning money with no return, a new listing stuck in cold start, ROI (see glossary below) below breakeven, deciding whether to join a promotion event, or volume dropping for unknown reasons.
